@@ -37,7 +37,7 @@ set status = 'COMPLETED'
 where appointment_id = 104;
 -- sau khi chạy, trả về tb: Error Code: 1644. Lỗi: Không thể đặt lịch khám vào thời điểm trong quá khứ!
 
--- lỗi ở đây là dùng NEW.status sẽ lấy dữ liệu mới nhập vào để so sánh trong khi ta cần đổi trạng thái cũ thành trạng thái mới
+-- lỗi ở đây là dùng NEW.status sẽ lấy dữ liệu mới nhập vào để so sánh trong khi ta cần ktra trạng thái cũ và đổi trạng thái cũ thành trạng thái mới
 
 -- phần B: sửa
 drop trigger if exists PreventStatusRevert;
